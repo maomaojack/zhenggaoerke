@@ -1,0 +1,8 @@
+interface:
+  display_name: "正高儿科 Skill"
+  short_description: "生成儿科正高考试复习总结"
+  brand_color: "#2563EB"
+  default_prompt: "Use $正高儿科-skill to summarize this pediatric disease chapter for senior-title exam review and export a downloadable Markdown file."
+
+policy:
+  allow_implicit_invocation: true
